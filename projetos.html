@@ -1,0 +1,87 @@
+<!doctype html>
+    <html lang="pt-BR">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      <title>Projetos — Organização Solidária</title>
+      <meta name="description" content="Projetos sociais, voluntariado e formas de doação.">
+      <link rel="preload" as="image" href="assets/img/projetos.webp" imagesrcset="assets/img/projetos.png 1x, assets/img/projetos.webp 2x">
+      <link rel="stylesheet" href="assets/css/style.css">
+    </head>
+    <body>
+      <header>
+        <div class="container header-inner">
+          <div class="site-title" aria-label="Organização Solidária">
+            <span aria-hidden="true">🤝</span>
+            <span>Organização Solidária</span>
+          </div>
+          <button id="nav-toggle" class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+          <nav id="nav" class="nav" aria-label="Principal">
+            <ul>
+              <li><a href="index.html" >Início</a></li>
+              <li class="dropdown" aria-expanded="false">
+                <button aria-haspopup="true" aria-expanded="false">Projetos ▾</button>
+                <div class="dropdown-menu" role="menu">
+                  <a href="projetos.html" role="menuitem" aria-current="page">Todos os projetos</a>
+                  <a href="projetos.html#voluntariado" role="menuitem">Voluntariado</a>
+                  <a href="projetos.html#doacoes" role="menuitem">Como doar</a>
+                </div>
+              </li>
+              <li><a href="cadastro.html" >Cadastro</a></li>
+            </ul>
+          </nav>
+        </div>
+      </header>
+
+      <main class="container">
+
+<section class="grid grid-2">
+  <article class="card">
+    <header>
+      <h1>Nossos Projetos</h1>
+      <p class="helper">Educação, saúde, bem-estar e inclusão social.</p>
+    </header>
+    <p>Atuamos com oficinas educativas, campanhas de saúde preventiva e apoio comunitário. O voluntariado é o coração da nossa atuação.</p>
+    <h2 id="voluntariado">Voluntariado</h2>
+    <p>Para ser voluntário(a), cadastre-se em nossa plataforma e selecione as áreas de interesse. Fornecemos treinamento básico para cada projeto.</p>
+    <h2 id="doacoes">Como Doar</h2>
+    <p>Você pode doar valores, alimentos, materiais escolares e itens de higiene. Cada contribuição é registrada com transparência.</p>
+    <div class="alert alert-info">Dica: doe itens de higiene pessoal — alta demanda neste mês.</div>
+  </article>
+  <figure class="card">
+    <img src="assets/img/projetos.webp" alt="Equipe de voluntários organizando doações"><figcaption>Voluntariado e doações que geram impacto real.</figcaption>
+  </figure>
+</section>
+<section class="grid-12 mt-4">
+  <div class="card span-12 sm-span-6 md-span-4"><h3>Reforço Escolar</h3><p>Alfabetização e reforço de matemática.</p></div>
+  <div class="card span-12 sm-span-6 md-span-4"><h3>Saúde Comunitária</h3><p>Campanhas de prevenção e cuidados básicos.</p></div>
+  <div class="card span-12 sm-span-12 md-span-4"><h3>Esporte & Lazer</h3><p>Atividades físicas para todas as idades.</p></div>
+</section>
+
+      </main>
+
+      <footer>
+        <div class="container footer-inner">
+          <p>&copy; 2025 Organização Solidária — Todos os direitos reservados.</p>
+          <div class="badge" aria-label="Contato">
+            <span>📞 (16) 3333-0000</span><span>•</span><a href="mailto:contato@orgsolidaria.org.br">contato@orgsolidaria.org.br</a>
+          </div>
+        </div>
+      </footer>
+      <script src="assets/js/masks.js" defer></script>
+      <script src="assets/js/ui.js" defer></script>
+      <div class="toast" role="status" aria-live="polite"></div>
+      <div id="modal-news" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true">
+        <div class="modal">
+          <header>
+            <h3>Novidades</h3>
+            <button class="btn btn-outline" onclick="closeModal('modal-news')">Fechar</button>
+          </header>
+          <p>Obrigado por visitar nossa plataforma! Fique à vontade para explorar os projetos.</p>
+          <div class="modal-actions">
+            <button class="btn" onclick="closeModal('modal-news')">OK</button>
+          </div>
+        </div>
+      </div>
+    </body>
+    </html>
